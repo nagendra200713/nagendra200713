@@ -15,7 +15,7 @@
 # About Me
 
 I am a B.Tech Artificial Intelligence and Data Science student
-interested in Web Development, Software Development and AI.
+
 
 I enjoy building practical projects, learning new technologies
 and improving my programming skills through real-world applications.
